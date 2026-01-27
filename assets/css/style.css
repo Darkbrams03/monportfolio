@@ -52,6 +52,7 @@ html {
 .b1
 {
     background-color: #FFD700;
+    color: black;
 }
 
 .b1:hover
@@ -94,5 +95,75 @@ html {
     height: 100vh;
 }
 
+
+.container-profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%; /* Prend la place dans le flex parent */
+}
+
+.img-profile {
+    width: 350px; /* Largeur idéale : ni trop grande, ni trop petite */
+    max-width: 85%; /* S'adapte sur les petits téléphones pour ne pas déborder */
+    height: auto;
+    border-radius: 1rem;
+    border: 2px solid rgba(255, 215, 0, 0.2); /* Ton liseré jaune */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+}
+
+/* Ajustement pour les écrans PC */
+@media (min-width: 760px) {
+    .img-profile {
+        width: 400px;
+        height: 450px; /* Un peu plus grand sur ordinateur */
+    }
+}
+
+
+/* Le conteneur parent (celui qui contient la photo et ce texte) */
+.SectionHeader .flex-col.md:flex-row {
+    gap: 20px; /* Réduit l'espace entre la photo et le texte à 20px */
+    max-width: 1200px; /* Rend l'ensemble plus large sur l'écran */
+}
+
+
+
+.hero-text-container h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem); /* Taille fluide selon l'écran */
+    line-height: 1.1;
+    margin-bottom: 15px;
+    
+}
+
+/* Conteneur des boutons */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* Style des liens transformés en boutons */
+.hero-buttons a {
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 400;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.b-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.b-outline:hover {
+    background: white;
+    color: black;
+}
 
 
