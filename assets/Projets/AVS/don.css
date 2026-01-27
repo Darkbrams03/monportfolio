@@ -1,0 +1,322 @@
+header{
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background-color: #ffffff;
+    box-shadow: 0px 4px 6px rgb(192, 188, 188);
+  
+}
+header{
+    border-bottom: 1px solid none;
+    padding-bottom: 10px;
+    
+
+}
+
+.navi{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.navi ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    gap: 35px;
+}
+.navi ul a{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: outfit;
+    
+}
+
+.navi ul li a 
+{
+    text-decoration: none;
+    color: black;
+}
+
+
+.nav a.active
+{
+color: #BC4B51;
+}
+
+
+.navi ul li a:hover 
+{
+   transform: scale(1.1);
+   color: #BC4B51;
+}
+
+.bout  .b1 {
+
+    text-decoration: none;
+    width: 100px;
+    background-color: #ffffff;
+}
+
+.b2
+{
+    background-color: #BC4B51;
+    border: none;
+    height:35px ;
+    width: 120px;
+    border-radius: 7px;
+   
+   
+}
+
+.b1
+{
+    border: none;
+    text-decoration: none;
+    color: #BC4B51;
+}
+
+.b22
+{
+    text-decoration: none;
+    color:white ;
+    font-family: poppins;
+    
+}
+
+.b11
+{
+    color: #BC4B51;
+    font-family: poppins;
+
+}
+
+.scroll-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.3s;
+  }
+  
+  .scroll-btn.show {
+    opacity: 1;
+  }
+  
+  .scroll-btn:hover {
+    transform: scale(1.1);
+  }
+
+
+  .foot
+{
+   margin-top: 300px;
+    border: 1px solid #8d8989;
+    border-right:white ;
+    border-left:white ;
+    border-bottom:white ;
+   
+}
+
+.fot2
+{
+    margin-top: 28px;
+    margin-left: 4%;
+}
+
+.fot
+{
+    margin-top: 20px;
+    margin-left: 39px;
+}
+
+.foote
+{
+    margin-left: 650px;
+    display: flex;
+    flex-direction: row;
+    gap:40px;
+    margin-top: -120px;
+    font-family:outfit ;
+}
+
+.fte
+{
+    color: #BC4B51;
+    font-weight: bold;
+    font-family:outfit ;
+}
+
+.grp
+{
+    margin-left: 90%;
+    margin-top: -5%;
+}
+
+
+  .hdon
+  {
+    margin-top: 10%;
+    text-align: center;
+    font-family: outfit;
+
+  }
+
+  .pdon
+  {
+    text-align: center;
+    font-size: 20px;
+    font-family: outfit;
+  }
+
+  .imdon
+
+  {
+    margin-left: 42%;
+   
+}
+
+  .hdon1
+  {
+    text-align: center;
+    margin-top: 10%;
+    font-family: outfit;
+    font-size: 40px;
+
+  }
+
+  .pdon1
+  {
+   
+    margin-left: 25%;
+    margin-top: -15%;
+  
+  }
+
+  .bdon
+  {
+    margin-top: 30px;
+    margin-left: 25%;
+    border: none;
+    width: 200px;
+    height: 35px;
+    border-radius: 15px;
+    background-color: #12733B;
+   
+  }
+
+  .imdon1
+  {
+    margin-left: 60%;
+    margin-top: -15%;
+  }
+
+  .ddon
+  {
+    background: linear-gradient(to right bottom, #e0868a, #e9caca);
+    height: 300px;
+    width: 1000px;
+    margin-left: 15%;
+  }
+
+  #main2
+  {
+    margin-top: 25%;
+  }
+
+  .hdon2
+  {
+   
+    text-align: center;
+    font-family: outfit;
+    font-size: 40px;
+  }
+
+  .imdon2
+  {
+    margin-top: -18%;
+    margin-left: 20%;
+   border-radius: 15px;
+   
+  }
+
+ 
+
+  .pdon2
+  {
+    margin-left: 50%;
+    margin-top:-15% ;
+  }
+
+  .bdon1
+{
+    border: none;
+    width: 200px;
+    height: 35px;
+    border-radius: 15px;
+    background-color: #12733B;
+    margin-left: 50%;
+}
+
+#main3
+{
+    margin-top: 25%;
+}
+
+.hdon3
+{
+    
+    text-align: center;
+    font-family: outfit;
+    font-size: 40px;
+}
+
+
+
+
+
+
+.hnf
+{
+  margin-top: 10%;
+  font-family: outfit;
+  font-size: 40px;
+  margin-left: 5%;
+}
+
+.iform
+{
+  margin-left: 39%;
+  margin-top: 10%;
+}
+
+.hnf2
+{
+  font-family: outfit;
+  font-size: 25px;
+  text-align: center;
+}
+
+.pnf
+{
+  text-align: center;
+  font-family: poppins;
+}

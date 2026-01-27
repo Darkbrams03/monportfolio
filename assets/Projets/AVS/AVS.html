@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="AVS.css">
+    
+    <script src="scroll.js" defer ></script>
+    
+
+</head>
+<body>
+
+    <header>
+        <div class="log">
+            <img src="logo.png" height="45px">
+        </div>
+        <div class="navi">
+                <ul>
+                    <li><a href="AVS.html">Accueil</a></li>
+                    <li><a href="A propos1.html">A propos</a></li>
+                    <li><a href="Don.html">Faire un don</a></li>
+                    <li><a href="Nformat.html">Nos formations</a></li>
+                    <li><a href="Boutique.html">Boutique en ligne</a></li>
+                </ul>
+                <div class="bout">
+                    <button class="b1"><a class="b11" href="">S'enregistrer</a></button>
+                    <button class="b2"><a class="b22" href>Se connecter</a></button>
+                </div>
+        </div>
+    </header>
+
+
+<main>
+    <section id="maini">
+
+        <div class="maini1">
+
+        <h2 class="ht1">ENSEMBLE</br> CULTIVONS</br> UN AVENIR DURABLE !</h2>
+        <p class="p1">AVENIR VERT SOLIDAIRE AVS est une association dédiée a la</br> transition agroécologique et 
+            a la promotion de la solidarité.</br>
+            Vous aussi, faites partie du changement!</br>
+            Soutenez un projet,faites un don ou engagez vous a nos cotés.
+        </p>
+
+        <button class="b3"><a class="b13" href="A propos1.html">A propos de nous</a></button>
+        <button class="b4"><a class="b14" href="Don.html">faire un don</a></button>
+                <div class="im1">
+                    <img src="ecology(2).png" height="400px" >
+                </div>
+        </div>
+    </section>
+
+    <section class="Slide">
+
+        <div class="carousel-wrapper">
+            <div class="swiper-container">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img class="sli" src="Image.png" alt="Image 1"></div>
+                    <div class="swiper-slide"><img class="sli" src="Image(1).png" alt="Image 2"></div>
+                    <div class="swiper-slide"><img class="sli" src="Image(2).png" alt="Image 3"></div>
+                    <div class="swiper-slide"><img class="sli" src="IMG_0033.jpg" alt="Image 2"></div>
+                    
+                    
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+        <script>
+            var swiper = new Swiper('.swiper-container', {
+                slidesPerView: 3,
+                spaceBetween: 5,
+                centeredSlides: true,
+                loop: true,
+                autoplay: {
+                    delay: 2500,
+                    disableOnInteraction: false,
+                },
+                on: {
+                    slideChangeTransitionEnd: function () {
+                        document.querySelectorAll('.swiper-slide').forEach(slide => {
+                            slide.classList.remove('swiper-slide-prev', 'swiper-slide-next');
+                        });
+                        let activeSlide = document.querySelector('.swiper-slide-active');
+                        if (activeSlide) {
+                            let prevSlide = activeSlide.previousElementSibling;
+                            let nextSlide = activeSlide.nextElementSibling;
+                            if (prevSlide) prevSlide.classList.add('swiper-slide-prev');
+                            if (nextSlide) nextSlide.classList.add('swiper-slide-next');
+                        }
+                    }
+                }
+            });
+        </script>
+       
+  
+    </section>
+
+           
+
+    <section id="main2">
+       <div class="vec ">
+             <img class="vg1" src="vegetables-cook(1).png" height="140px">
+             <img class="v1" src="Vector(2).png" height="70px">
+        </div>
+
+        <div class="chi ">
+            <div class="ch1" >
+                <h4 class="hc1">+15K</h4>
+                <p class="ph1">Lorem ipsum dolor sit amet</br> consectetur. Sit libero mi mauris</br>
+                 interdum amet vitae lectus eget</br> rhoncus.</p>
+            </div>
+
+            <div class="ch1 chh1  ">
+                <h4 class="hc1">+1.300K</h4>
+                <p class="ph1">Lorem ipsum dolor sit amet</br> consectetur. Sit libero mi mauris</br>
+                 interdum amet vitae lectus eget</br> rhoncus.</p>
+            </div>
+
+            <div class="ch1" >
+                <h4 class="hc1">+1000K</h4>
+                <p class="ph1">Lorem ipsum dolor sit amet</br> consectetur. Sit libero mi mauris</br>
+                 interdum amet vitae lectus eget</br> rhoncus.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="main3">
+        <img src="VCT.png"  width="1400px" height="1500px">
+        <div class="don">
+            <h5 class="dh1">Pourquoi</br> faire un don ?</h5>
+            <p class="phh3">Faire un don, c’est agir concrètement pour un monde plus durable</br>
+             et solidaire. Votre contribution permet de: protéger</br>
+              l’environnement grâce à des projets agroécologiques innovantes,</br>
+               éduquer et sensibiliser les générations futures à des pratiques</br>
+                durables, soutenir les communautés vulnérables en leur offrant</br> des solutions adaptées.</br></br>
+
+            Agissez dès aujourd'hui ! Faites un don et devenez un acteur du changement.</p>
+            <button class="boutt1"><a class="b15" href="Don.html" >Faire un don</a></button>
+        </div>
+        <div class="onl">
+            <img src="online-gifting(1).png" height="300px">
+        </div>
+    </section>
+
+
+<section>
+    
+
+        
+            <img class="im" src="human-right(1).png" height="350px">
+       
+
+        <div class="bei">
+            <p class="Htt">  Pourquoi faire</br> 
+                du Bénévolat ?</p>      
+            <p class="Ptt">1-Agir pour la planète :</p>
+            <p class="pit">Participez à des projets concrets en faveur de
+                 l’agroécologie et de la transition écologique.</p>
+
+            <p class="ptt2"> 2-Avoir un impact social :</p>
+
+            <p class="pit2">Aidez les communautés en sensibilisant et en
+                 formant les jeunes aux pratiques durables.</p>
+            <p class="ptt3">3-Développer des compétences:</p>
+            <p class="ptt4">Apprenez, partage et évoluez au sein d’une
+                 équipe engagée et passionnée.
+            </p>
+     </div>  
+    </section>  
+
+  
+
+    <div class="bei2">
+        <img src="V1.png" height="200px">
+    </div>
+
+   <div class="HH">
+    <P class="HH3">Rejoignez-nous et faites la différence! </P>
+    </div>
+    <button class="boutt2"><a class="a16" href="bénevole.html">PARTICIPEZ</a></button>
+  
+</main>
+
+<button id="scrollToTop" class="scroll-btn">↑</button>
+
+
+<footer class="foot">
+    <div class="fot">
+        <img class="fot" src="logo.png" height="50px" width="50px">
+    </div>
+    
+    <div class="fot2">
+        <img  src="Group 43.png" height="25px">
+    </div>
+
+        <div class="foote">
+            <div class="foote1">
+                <p class="fte">Terme de</br> confidentialités</p>
+                <p>Contrat</p>
+                <p>A propos</p>
+                <p>Newsletter</p>
+            </div>
+            <div class="foote1">
+                <p class="fte">Menu</p>
+                <p>Acceuil</p>
+                <p>Faire un don</p>
+                <p>Boutique</p>
+                <p>Blog</p>
+            </div>
+            <div class="foote1">
+                <p class="fte">Contact</p>
+                <p>+229 56321478</p>
+                <p>contact@mgail</p>
+                <p>Localisation</p>
+            </div>
+            
+        </div>
+        
+        <div class="grp">
+            <img  src="Group.png" height="70px">
+        </div>
+
+</footer>
+
+    
+</body>
+</html>

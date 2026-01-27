@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORTFOLIO-BRAMS</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="bg-black">
+
+ <section id="home" class="SectionHeader relative w-full min-h-screen bg-black ">
+
+<header id="mainHeader" class="fixed top-0 left-0 z-50 w-full transition-all duration-700">
+  <div id="headerContent" class="w-[90%] mx-auto mt-6 flex items-center justify-between px-6 py-3 border border-white rounded-full backdrop-blur-md bg-black/70 transition-all duration-700 ease-in-out">
+
+    <!-- Effet décoratif -->
+    <div class="absolute inset-0 bg-gradient-to-r from-purple-600 via-pink-500 to-yellow-400 opacity-30 blur-3xl"></div>
+
+    <!-- Logo -->
+    <div class="relative flex items-center space-x-2 z-10">
+      <div class="w-7 h-7 rounded-full border-2 border-white flex items-center justify-center">
+        <div class="w-3 h-3 bg-white rounded-full animate-pulse"></div>
+      </div>
+      <span class="text-white font-montserrat font-semibold text-lg">BOURAIMA RICARDO</span>
+    </div>
+
+    <!-- Menu -->
+    <nav class="relative z-10 font-montserrat">
+      <ul class="flex space-x-8 text-white font-light">
+        <li><a href="#home" class="hover:text-yellow-400 transition">Accueil</a></li>
+        <li><a href="#projets" class="hover:text-yellow-400 transition">Projets</a></li>
+        <li><a href="#about" class="hover:text-yellow-400 transition">À propos</a></li>
+        <li><a href="#contact" class="hover:text-yellow-400 transition">Contacts</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+
+
+
+  <!-- Contenu centré -->
+  <div class="flex flex-col items-center justify-center text-center text-white max-w-5xl mx-auto h-[calc(100vh-100px)] px-6 Herotexte" >
+    
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+      BOURAIMA Ricardo Abdul Muqtadir
+    </h1>
+
+
+     <div class="flex flex-col sm:flex-row justify-center gap-4">
+      <h2 class="text-2xl md:text-3xl titre1">DEVELOPPEUR WEB JUNIOR</h2>
+
+    </div>
+
+    <div class="flex flex-col sm:flex-row justify-center gap-4 mt-4">
+      <a href="#projets" class="px-6 py-3 bg-yellow-400 text-black  rounded-lg  b1 transition">
+        <i class="fas fa-code"></i>
+        Voir mes projets
+      </a>
+      <a href="#contact" class="px-6 py-3 border border-white text-white  rounded-lg hover:bg-white hover:text-black transition">
+        <i class="fas fa-envelope"></i>
+        Me contacter
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="projets" class="SectionProjets bg-white py-16 ">
+  <div class="text-center mb-12">
+    <h2 class="text-4xl md:text-5xl font-bold text-gray-800">Mes Projets</h2>
+    <p class="text-gray-600 mt-2">Découvrez quelques-uns de mes travaux récents</p>
+  </div>
+
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+    
+    <!-- Card 1 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col" data-aos="fade-up" data-aos-delay="500">
+      <img src="./assets/image/P1.PNG" alt="Projet 1" class="w-full h-56 object-cover">
+      <div class="p-6 flex-1 flex flex-col">
+        <h3 class="text-2xl font-bold mb-2 text-gray-800">AVENIR VERT SOLIDAIRE</h3>
+        <p class="text-gray-600 flex-1">
+          Je suis intervenu sur ce projet en tant que développeur Back End et Front End pour la
+          création d’un site dynamique pour l’ONG AVS.
+        </p>
+        <div class="mt-4">
+          <a href="detailsproj.html" class="px-5 py-2 bg-yellow-400 text-black rounded-lg hover:bg-yellow-500 transition">
+            Voir plus
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col" data-aos="fade-up" data-aos-delay="700">
+      <img src="./assets/image/C2.jpg" alt="Projet 2" class="w-full h-56 object-cover">
+      <div class="p-6 flex-1 flex flex-col">
+        <h3 class="text-2xl font-bold mb-2 text-gray-800">FIEREMENT BENINOIS</h3>
+        <p class="text-gray-600 flex-1">
+          Je suis intervenu sur ce projet en tant que développeur Back End et Front End pour la
+          création d’un site dynamique pour l’entreprise Fièrement Béninois.
+        </p>
+        <div class="mt-4">
+          <a href="#" class="px-5 py-2 bg-yellow-400 text-black rounded-lg hover:bg-yellow-500 transition">
+            Voir plus
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col" data-aos="fade-up" data-aos-delay="800">
+      <img src="./assets/image/Acceuil BA.PNG" alt="Projet 3" class="w-full h-56 object-cover">
+      <div class="p-6 flex-1 flex flex-col">
+        <h3 class="text-2xl font-bold mb-2 text-gray-800">BENIN AUTO-ECOLE</h3>
+        <p class="text-gray-600 flex-1">
+          Je suis intervenu sur ce projet en tant que développeur Back End et Front End pour la
+          création d’un site dynamique pour l’entreprise Bénin Auto-école pour la création d’une
+          plateforme e-learning.
+        </p>
+        <div class="mt-4">
+          <a href="detailsproj2.html" class="px-5 py-2 bg-yellow-400 text-black rounded-lg hover:bg-yellow-500 transition">
+            Voir plus
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="about" class="sectionabout bg-black text-white flex flex-col py-20 px-6">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 flex-1">
+
+    <!-- Bio -->
+    <div class="bio opacity-0 translate-y-10 transition-all duration-700">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 text-yellow-400">À propos de moi</h2>
+      <p class="text-gray-300 mb-6 leading-relaxed">
+        Jeune développeur web passionné par la création de solutions digitales innovantes, modernes et performantes. 
+        Toujours en quête d’apprentissage, j’aime relever des défis techniques et transformer des idées en projets concrets.
+      </p>
+      
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-gray-400 text-sm">
+        <li><span class="font-bold text-white">Âge :</span> 20</li>
+        <li><span class="font-bold text-white">Téléphone :</span>0161903019</li>
+        <li><span class="font-bold text-white">Email :</span>erensmith2005@gmail.com</li>
+        <li><span class="font-bold text-white">Ville :</span>Cotonou, Gbedjromede</li>
+        <li><span class="font-bold text-white">Freelance :</span> Disponible</li>
+      </ul>
+    </div>
+
+    <!-- Compétences -->
+    <div class="competences opacity-0 translate-y-10 transition-all duration-700">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 text-yellow-400">Compétences</h2>
+      
+      <!-- Frontend -->
+      <div class="mb-6">
+        <h3 class="text-xl font-semibold mb-2">Frontend</h3>
+        <div class="w-full bg-gray-800 rounded-full h-3 overflow-hidden">
+          <div class="frontend-bar bg-yellow-400 h-3 rounded-full w-0" data-width="85%"></div>
+        </div>
+        <p class="text-sm text-gray-400 mt-1">HTML, CSS, JS, React</p>
+      </div>
+
+      <!-- Backend -->
+      <div class="mb-6">
+        <h3 class="text-xl font-semibold mb-2">Backend</h3>
+        <div class="w-full bg-gray-800 rounded-full h-3 overflow-hidden">
+          <div class="backend-bar bg-yellow-400 h-3 rounded-full w-0" data-width="70%"></div>
+        </div>
+        <p class="text-sm text-gray-400 mt-1">PHP, Laravel, Node.js, Express</p>
+      </div>
+
+      <!-- Outils -->
+      <div class="mb-6">
+        <h3 class="text-xl font-semibold mb-2">Outils</h3>
+        <div class="w-full bg-gray-800 rounded-full h-3 overflow-hidden">
+          <div class="tools-bar bg-yellow-400 h-3 rounded-full w-0" data-width="75%"></div>
+        </div>
+        <p class="text-sm text-gray-400 mt-1">Git, Figma, VS Code, Tailwind</p>
+      </div>
+
+      <!-- Soft Skills -->
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Soft Skills</h3>
+        <div class="w-full bg-gray-800 rounded-full h-3 overflow-hidden">
+          <div class="soft-bar bg-yellow-400 h-3 rounded-full w-0" data-width="90%"></div>
+        </div>
+        <p class="text-sm text-gray-400 mt-1">Esprit d’équipe, Créativité, Communication</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bouton MON CV centré en bas -->
+  <div class="w-full flex justify-center mt-10">
+  <a href="assets/Ricardo BOURAIMA.pdf" 
+     target="_blank" 
+    
+     class="bg-yellow-400 text-black font-semibold px-6 py-3 rounded-lg hover:bg-yellow-500 transition flex items-center gap-2">
+    <i class="fas fa-file-pdf"></i> MON CV
+  </a>
+</div>
+
+</section>
+
+
+<section id="temoignages" class="sectiontem bg-white py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    
+    <!-- Titre -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl md:text-5xl font-bold text-dark-400">Témoignages</h2>
+      <p class="text-gray-600 mt-2">Ce que disent mes clients et collaborateurs</p>
+    </div>
+
+    <!-- Grid des témoignages -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Témoignage 1 -->
+      <div class="bg-gray-900 p-6 rounded-2xl shadow-lg hover:shadow-yellow-500/20 transition" data-aos="fade-up" data-aos-delay="500">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 rounded-full bg-yellow-400 flex items-center justify-center text-black font-bold">
+            I
+          </div>
+          <div class="ml-4">
+            <h3 class="text-lg font-semibold text-white">IKONDE junior</h3>
+            <span class="text-gray-400 text-sm">Entrepreneur</span>
+          </div>
+        </div>
+        <p class="text-gray-300 italic">
+          "Toujours à l'écoute et réactif, Ricardo a su répondre à toutes nos attentes."
+        </p>
+      </div>
+
+      <!-- Témoignage 2 -->
+      <div class="bg-gray-900 p-6 rounded-2xl shadow-lg hover:shadow-yellow-500/20 transition" data-aos="fade-up" data-aos-delay="700">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 rounded-full bg-yellow-400 flex items-center justify-center text-black font-bold">
+            A
+          </div>
+          <div class="ml-4">
+            <h3 class="text-lg font-semibold text-white">AYITCHEDEHOU yemima</h3>
+            <span class="text-gray-400 text-sm">Développeuse Web</span>
+          </div>
+        </div>
+        <p class="text-gray-300 italic">
+          "Un vrai plaisir de travailler avec Ricardo ! Il a su transformer nos idées en une réalité numérique."
+        </p>
+      </div>
+
+      <!-- Témoignage 3 -->
+      <div class="bg-gray-900 p-6 rounded-2xl shadow-lg hover:shadow-yellow-500/20 transition" data-aos="fade-up" data-aos-delay="800">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 rounded-full bg-yellow-400 flex items-center justify-center text-black font-bold">
+            M
+          </div>
+          <div class="ml-4">
+            <h3 class="text-lg font-semibold text-white">Mohamed Ali</h3>
+            <span class="text-gray-400 text-sm">CEO de BENIN AUTO ECOLE</span>
+          </div>
+        </div>
+        <p class="text-gray-300 italic">
+          "Un vrai passionné du web ! Ricardo a conçu une plateforme performante et intuitive qui a boosté notre business."
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="SectionContact bg-black text-white py-20 px-6">
+
+  <div class="text-center mb-12">
+    <h2 class="text-4xl md:text-5xl font-bold text-white">Contacts</h2>
+    <p class="text-gray-400 mt-2">N'hésitez pas à me contacter pour discuter de votre projet !</p>
+  </div>
+
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+
+    <!-- Infos & Réseaux à gauche -->
+    <div class="flex flex-col justify-center gap-6 order-2 md:order-1">
+      <h2 class="text-3xl font-bold mb-4">Mes informations</h2>
+      <p>Email: <a href="mailto:erensmith2005@example.com" class="text-yellow-400">erensmith2005@gmail.com</a></p>
+      <p>Téléphone: <a href="tel:+1234567890" class="text-yellow-400">+229 0161903019</a></p>
+
+      <div class="flex space-x-4 mt-4">
+        <a href="https://github.com/tonprofil" target="_blank" class="text-white hover:text-yellow-400 transition text-2xl">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/tonprofil" target="_blank" class="text-white hover:text-yellow-400 transition text-2xl">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://twitter.com/tonprofil" target="_blank" class="text-white hover:text-yellow-400 transition text-2xl">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="https://facebook.com/tonprofil" target="_blank" class="text-white hover:text-yellow-400 transition text-2xl">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://instagram.com/tonprofil" target="_blank" class="text-white hover:text-yellow-400 transition text-2xl">
+          <i class="fab fa-instagram"></i>
+        </a>
+       
+      </div>
+    </div>
+
+    <!-- Formulaire à droite -->
+    <div class="bg-gray-900 p-8 rounded-2xl shadow-lg order-1 md:order-2">
+      <h2 class="text-3xl font-bold mb-6">Contactez-moi</h2>
+      <form class="flex flex-col gap-4">
+        <input type="text" name="name" placeholder="Votre nom" class="p-3 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-400" required>
+        <input type="email" name="email" placeholder="Votre email" class="p-3 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-400" required>
+        <textarea name="message" placeholder="Votre message" rows="5" class="p-3 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-yellow-400" required></textarea>
+        <button type="submit" class="bg-yellow-400 text-black font-semibold py-3 rounded-lg hover:bg-yellow-500 transition">Envoyer</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+
+<script>
+
+const headerContent = document.getElementById('headerContent');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) {
+    // Scroll : full width, pas de marge, bords carrés
+    headerContent.style.width = '100%';
+    headerContent.style.borderRadius = '0px';
+    headerContent.style.margin = '0';
+    headerContent.style.borderColor = '#FFD700';
+  } else {
+    // Page d'accueil : centré avec marge et bords arrondis
+    headerContent.style.width = '90%';
+    headerContent.style.borderRadius = '9999px';
+    headerContent.style.margin = '1.5rem auto'; // équivalent à mt-6 + mx-auto
+    headerContent.style.borderColor = '#fff';
+  }
+});
+
+</script>
+
+<script>
+function animateSection() {
+  const sections = document.querySelectorAll('.bio, .competences');
+
+  sections.forEach(section => {
+    const top = section.getBoundingClientRect().top;
+    const windowHeight = window.innerHeight;
+
+    if (top < windowHeight - 100) {
+      section.classList.remove('opacity-0', 'translate-y-10');
+      section.classList.add('opacity-100', 'translate-y-0');
+
+      // Animation des barres
+      const bars = section.querySelectorAll('div[data-width]');
+      bars.forEach(bar => {
+        bar.style.width = bar.getAttribute('data-width');
+      });
+    }
+  });
+}
+
+window.addEventListener('scroll', animateSection);
+window.addEventListener('load', animateSection);
+</script>
+
+
+
+<script src="assets/js/scroll.js"></script>
+</body>
+
+</html>

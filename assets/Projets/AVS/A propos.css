@@ -1,0 +1,88 @@
+.log
+{
+    margin-left: 30px;
+}
+#header
+{
+   
+    height: 30px;
+    border:1px solid  #4A694A;
+    border-right:white ;
+    border-left:white ;
+    border-top:white ;
+    padding-bottom: 35px;
+}
+
+nav ul li a
+{
+  text-decoration: none;
+  color: black;
+
+}
+
+nav ul li a:hover
+{
+   
+    color: #4A694A;
+}
+
+nav ul li 
+{
+  list-style-type: none;
+  font-family:outfit ;
+
+}
+
+.head
+{
+    display: flex;
+    flex-direction: row;
+    margin-left:350px ;
+    margin-top: -60px;
+    gap: 20px;
+    justify-content:center ; 
+}
+
+.bo1
+{
+    text-decoration: underline;
+    color: #12733B;
+}
+
+.b2
+{
+    border: none;
+    background-color:#12733B;
+    height:28px ;
+    width: 110px;
+    text-align: center;
+    font-family:outfit ;
+   
+ 
+}
+.b1
+{
+    border: none;
+    background-color:#ffffff;
+    font-family:outfit ;
+    border: 3px solid rgb(184, 178, 178);
+    border-bottom: #ffffff;
+    border-right: #ffffff;
+    border-top: #ffffff;
+    padding-left: 50px;
+    
+    
+}
+
+
+
+.navi
+{
+    margin-top:28px ;
+}
+
+.bo2
+{
+  color: white;
+  
+}
